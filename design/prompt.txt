@@ -1,0 +1,34 @@
+Build a fully functional Vietnamese CV Generator website using the selected Google Stitch design.
+IMPORTANT REQUIREMENTS:
+
+
+Use the exact Stitch design as the visual reference.
+
+Preserve the original dark navy blue background, electric blue neon effects, cyan borders, light blue panels, icons and layout.
+
+Create an editable Vietnamese CV form.
+
+Allow users to upload their actual portrait photos.
+
+Automatically populate all CV fields into the original design.
+
+Include personal information, education and exactly two work experience sections.
+
+Provide real-time CV preview.
+
+Allow users to edit and save their CV drafts.
+
+Export high-quality A4 PDF with Vietnamese font support.
+
+Preserve the portrait photo and all visual effects in PDF exports.
+
+Make the website responsive on desktop and mobile.
+
+Allow free access without requiring login.
+
+Do not create additional CV templates.
+
+Do not redesign or simplify the original Stitch design.
+
+Ensure all buttons and functions work correctly.
+Build the complete React application, not just a static visual mockup. You can hotlink images from the html
